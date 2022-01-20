@@ -26,10 +26,10 @@ Jeden Samstag @ [Marlesgrube Ecke Obertrave.](https://www.openstreetmap.org/#map
 ## Unsere Reaktion auf den Nazi-Vorwurf
 Seit Beginn unserer Demos werden Menschen, die radikale Ideologien verbreiten, aus unserem Demonstrationszug ausgeschlossen.
 
-Auf die neuen unhaltbaren Nazi-Vorwürfe reagieren wir, indem wir selbst "Nazis raus!" skandieren, sobald wir durch eine Gegendemonstration als "Nazis" verunglimpft werden und indem wir teils Schilder tragen bzw. an unsere Lautsprecherwagen hängen, auf denen "Ich laufe nicht mit Nazis" steht ([als PDF herunterladen](https://luebeck-selbstbestimmt.de/assets/ich_laufe_nicht_mit_nazis.pdf)).
+Auf die neuen unhaltbaren Nazi-Vorwürfe reagieren wir, indem wir selbst "Nazis raus!" skandieren, sobald wir durch eine Gegendemonstration als "Nazis" verunglimpft werden und indem wir teils Schilder tragen bzw. an unsere Lautsprecherwagen hängen, auf denen "Ich laufe nicht mit Nazis" steht ([als PDF herunterladen](https://assets.luebeck-selbstbestimmt.de/kontaktschuld/ich%20laufe%20nicht%20mit%20Nazis.pdf)).
 
 ## Weitere Demonstrationen
 [spaziergang.app](https://spaziergang.app/)
 
 ## Flyer
-![Flyer](https://luebeck-selbstbestimmt.de/flyer_termin.jpg)
+![Flyer](https://assets.luebeck-selbstbestimmt.de/flyer/flyer_termin.jpg)
