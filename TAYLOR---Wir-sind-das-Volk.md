@@ -1,6 +1,3 @@
-# TAYLOR - Wir sind das Volk
-
-* * *
 QR-Code zum Weitergeben dieser Seite:  
 ![QR code](https://luebeck-selbstbestimmt.de/liedtexte_/taylor_wir_sind_das_volk/qr_code.png)  
 Liedtext samt QR-Code [als PDF herunterladen](https://luebeck-selbstbestimmt.de/liedtexte/taylor_wir_sind_das_volk/TAYLOR%20-%20Wir%20sind%20das%20Volk.pdf).
