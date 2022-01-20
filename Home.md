@@ -1,0 +1,35 @@
+# Lübeck ❤️ selbstbestimmt Leben
+
+**Angemeldete Demonstrationen in Lübeck.**  
+Gegen Ausgrenzung und Spaltung. Für unsere Freiheit.
+
+## Montagsdemo
+Jeden Montag ab [Hermann-Hesse-Park](https://www.openstreetmap.org/#map=18/53.85900/10.69358) (Mühlentor).
+```
+17:45 Treffen
+18:00 Start des Umzugs
+20:00 Ende
+```
+
+GEMA ist angemeldet. Es kann also Musik mitgebracht werden.  
+Liedtext: TAYLOR - Wir sind das Volk
+
+## Samstagstreffen
+... zur Vernetzung und Absprache (stationär).
+
+Jeden Samstag @ [Marlesgrube Ecke Obertrave.](https://www.openstreetmap.org/#map=18/53.86358/10.68075)
+```
+15:00 Start
+16:30 Ende
+```
+
+## Unsere Reaktion auf den Nazi-Vorwurf
+Seit Beginn unserer Demos werden Menschen, die radikale Ideologien verbreiten, aus unserem Demonstrationszug ausgeschlossen.
+
+Auf die neuen unhaltbaren Nazi-Vorwürfe reagieren wir, indem wir selbst "Nazis raus!" skandieren, sobald wir durch eine Gegendemonstration als "Nazis" verunglimpft werden und indem wir teils Schilder tragen bzw. an unsere Lautsprecherwagen hängen, auf denen "Ich laufe nicht mit Nazis" steht ([als PDF herunterladen](https://luebeck-selbstbestimmt.de/assets/ich_laufe_nicht_mit_nazis.pdf)).
+
+## Weitere Demonstrationen
+[spaziergang.app](https://spaziergang.app/)
+
+## Flyer
+![Flyer](https://luebeck-selbstbestimmt.de/flyer_termin.jpg)
