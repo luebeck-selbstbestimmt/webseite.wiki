@@ -1,6 +1,6 @@
 # Lübeck ❤️ selbstbestimmt Leben
 **Angemeldete Demonstrationen in Lübeck.**  
-Gegen Ausgrenzung und Spaltung. Für unsere Freiheit.
+Gegen Ausgrenzung und Spaltung. Für Solidarität und Wissenschaft.
 
 ## Montagsdemo
 Jeden Montag ab [Hermann-Hesse-Park](https://www.openstreetmap.org/#map=18/53.85900/10.69358) (Mühlentor).
