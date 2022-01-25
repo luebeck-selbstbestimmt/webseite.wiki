@@ -1,5 +1,5 @@
 # Lübeck ❤️ selbstbestimmt Leben
-**Angemeldete Demonstrationen in Lübeck.**  
+**Angemeldete Demonstration in Lübeck.**  
 Gegen Ausgrenzung und Spaltung. Für Solidarität und Wissenschaft.
 
 ## Montagsdemo
@@ -12,15 +12,6 @@ Jeden Montag ab [Hermann-Hesse-Park](https://www.openstreetmap.org/#map=18/53.85
 
 GEMA ist angemeldet. Es kann also Musik mitgebracht werden.  
 Liedtext: TAYLOR - Wir sind das Volk
-
-## Samstagstreffen
-... zur Vernetzung und Absprache (stationär).
-
-Jeden Samstag @ [Marlesgrube Ecke Obertrave.](https://www.openstreetmap.org/#map=18/53.86358/10.68075)
-```
-15:00 Start
-16:30 Ende
-```
 
 ## Unsere Reaktion auf den Nazi-Vorwurf
 Seit Beginn unserer Demos werden Menschen, die radikale Ideologien verbreiten, aus unserem Demonstrationszug ausgeschlossen.
