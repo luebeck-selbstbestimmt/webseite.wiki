@@ -1,4 +1,4 @@
-# Lübeck ❤️ selbstbestimmt Leben
+# Lübeck ❤️ selbstbestimmt leben
 **Angemeldete Demonstration in Lübeck.**  
 Gegen Ausgrenzung und Spaltung. Für Solidarität und Wissenschaft.
 
