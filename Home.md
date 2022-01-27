@@ -2,6 +2,8 @@
 **Angemeldete Demonstration in Lübeck.**  
 Gegen Ausgrenzung und Spaltung. Für Solidarität und Wissenschaft.
 
+[Hier geht es zu unserem Chat.](https://t.me/joinchat/kgcP8FkB6Hg5YWUy)
+
 ## Montagsdemo
 Jeden Montag ab [Hermann-Hesse-Park](https://www.openstreetmap.org/#map=18/53.85900/10.69358) (Mühlentor).
 ```
