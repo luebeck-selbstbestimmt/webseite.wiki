@@ -32,4 +32,4 @@ Mit der Androhung juristischer Folgen versucht das Bundeskriminalamt, die Verbre
 [spaziergang.app](https://spaziergang.app/)
 
 ## Flyer
-![Flyer](https://assets.luebeck-selbstbestimmt.de/flyer/flyer_termin.jpg)
+WIP
