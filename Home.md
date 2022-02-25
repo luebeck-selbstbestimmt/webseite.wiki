@@ -5,9 +5,9 @@ Gegen Ausgrenzung und Spaltung. Für Solidarität und Wissenschaft.
 [Hier geht es zu unserem Chat.](https://t.me/joinchat/kgcP8FkB6Hg5YWUy)
 
 ## Montagsdemo
-Jeden Montag ab [Hermann-Hesse-Park](https://www.openstreetmap.org/#map=18/53.85900/10.69358) (Mühlentor).
+Jeden Montag vom [Grünstreifen am Burgfeld](https://www.openstreetmap.org/#map=18/53.87831/10.69607) (Straße: "Am Burgfeld").
 ```
-17:45 Treffen
+17:30 Treffen
 18:00 Start des Umzugs
 20:00 Ende
 ```
